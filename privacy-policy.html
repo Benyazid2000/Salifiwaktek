@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="html-root">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سياسة الخصوصية | Privacy Policy - Prayontime (صلي في وقتك)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0284c7;
+      --primary-dark: #0369a1;
+      --primary-light: #e0f2fe;
+      --emerald: #059669;
+      --gold: #d97706;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Cairo', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.8;
+      padding-bottom: 60px;
+    }
+
+    body.lang-en {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      direction: ltr;
+      text-align: left;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Bar */
+    header {
+      background: linear-gradient(135deg, #0284c7, #075985);
+      color: white;
+      padding: 40px 0 35px 0;
+      box-shadow: 0 4px 20px rgba(2, 132, 199, 0.2);
+      border-bottom: 4px solid var(--gold);
+    }
+
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .brand-section {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .logo-circle {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #e0f2fe, #bae6fd);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      border: 2px solid #fbbf24;
+      font-size: 28px;
+    }
+
+    .brand-titles h1 {
+      font-size: 26px;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .brand-titles p {
+      font-size: 14px;
+      color: #bae6fd;
+      margin-top: 4px;
+    }
+
+    /* Language Switcher */
+    .lang-switcher {
+      display: flex;
+      background: rgba(255, 255, 255, 0.15);
+      padding: 4px;
+      border-radius: 30px;
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: white;
+      padding: 8px 18px;
+      border-radius: 24px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 14px;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: white;
+      color: var(--primary-dark);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    /* Meta Details Card */
+    .meta-card {
+      background: var(--card-bg);
+      border-radius: 16px;
+      padding: 22px 28px;
+      margin-top: -20px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .meta-item span.label {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .meta-item span.value {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .meta-item a.value {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    .meta-item a.value:hover {
+      text-decoration: underline;
+    }
+
+    /* Content Cards */
+    main {
+      margin-top: 30px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: 16px;
+      padding: 30px;
+      margin-bottom: 24px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .card h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid var(--primary-light);
+      padding-bottom: 10px;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      font-size: 15px;
+    }
+
+    .card ul {
+      margin: 12px 0 16px 20px;
+      color: var(--text-muted);
+      font-size: 15px;
+    }
+
+    body.lang-en .card ul {
+      margin-left: 24px;
+      margin-right: 0;
+    }
+
+    .card li {
+      margin-bottom: 8px;
+    }
+
+    .badge-highlight {
+      background: #ecfdf5;
+      color: #065f46;
+      border: 1px solid #a7f3d0;
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+
+    .badge-warning {
+      background: #fffbeb;
+      color: #92400e;
+      border: 1px solid #fde68a;
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+
+    .lang-content {
+      display: none;
+    }
+
+    .lang-content.active {
+      display: block;
+    }
+
+    @media (max-width: 640px) {
+      .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .meta-card {
+        flex-direction: column;
+      }
+      .card {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container header-content">
+      <div class="brand-section">
+        <div class="logo-circle">🕊️🌙</div>
+        <div class="brand-titles">
+          <h1 id="header-title">صلي في وقتك (Prayontime)</h1>
+          <p id="header-subtitle">سياسة الخصوصية الرسمية وحماية البيانات</p>
+        </div>
+      </div>
+
+      <!-- Language Selector -->
+      <div class="lang-switcher">
+        <button class="lang-btn active" id="btn-ar" onclick="setLanguage('ar')">العربية</button>
+        <button class="lang-btn" id="btn-en" onclick="setLanguage('en')">English</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <!-- Metadata Info Bar -->
+    <div class="meta-card">
+      <div class="meta-item">
+        <span class="label" id="label-app">اسم التطبيق / App Name</span>
+        <span class="value">Prayontime (صلي في وقتك)</span>
+      </div>
+      <div class="meta-item">
+        <span class="label" id="label-package">معرف الحزمة / Package</span>
+        <span class="value" style="font-family: monospace;">com.abdessamie.myelhassane.salifiwaqtak</span>
+      </div>
+      <div class="meta-item">
+        <span class="label" id="label-dev">المطور والمالك / Developer</span>
+        <span class="value">Abdessamie My El Hassane (عبد السميع مولاي الحسن)</span>
+      </div>
+      <div class="meta-item">
+        <span class="label" id="label-contact">البريد الإلكتروني / Contact</span>
+        <a href="mailto:ABDESSAMIE.MYELHASSANE@gmail.com" class="value">ABDESSAMIE.MYELHASSANE@gmail.com</a>
+      </div>
+      <div class="meta-item">
+        <span class="label" id="label-updated">تاريخ التحديث / Last Updated</span>
+        <span class="value">October 2026</span>
+      </div>
+    </div>
+
+    <!-- ARABIC CONTENT -->
+    <main id="content-ar" class="lang-content active">
+      <div class="card">
+        <h2>📌 ١. مقدمة ونطاق سياسة الخصوصية</h2>
+        <p>
+          نحن في تطبيق <strong>صلي في وقتك (Prayontime)</strong> نحرص كل الحرص على احترام وحماية خصوصية مستخدمينا الكرام. تم إعداد هذه السياسة لتوضيح كيفية تعامل التطبيق مع بياناتك عند استخدامه لحساب مواقيت الصلاة الفلكية، تحديد اتجاه القبلة، قراءة وتلاوة القرآن الكريم، واستخدام عداد التسبيح.
+        </p>
+        <p>
+          يخضع هذا التطبيق لإشراف وتطوير <strong>عبد السميع مولاي الحسن (Abdessamie My El Hassane)</strong>، وهو مصمم ليعمل بأعلى معايير الأمان مع الامتثال التام لسياسات مطوري Google Play وقوانين حماية البيانات العامة (GDPR).
+        </p>
+        <div class="badge-highlight">
+          ✅ تأكيد حاسم: تطبيق "صلي في وقتك" لا يبيع ولا يؤجر ولا يشارك أي بيانات شخصية أو معلومات جغرافية مع أي جهة إعلانية أو طرف ثالث إطلاقاً.
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>📍 ٢. بيانات الموقع الجغرافي (Location Data) وكيفية استخدامها</h2>
+        <p>
+          يطلب التطبيق إذن الوصول إلى الموقع الجغرافي (<strong>ACCESS_FINE_LOCATION</strong> و <strong>ACCESS_COARSE_LOCATION</strong>) لغرضين محددين وضروريين فقط:
+        </p>
+        <ul>
+          <li><strong>حساب مواقيت الصلاة:</strong> لتحديد إحداثيات خط الطول وخط العرض بدقة بالغة لحساب أوقات الصلوات الخمس والشروق فلكياً حسب موقعك الحالي.</li>
+          <li><strong>بوصلة القبلة المشرفة:</strong> لحساب زاوية الانحراف المغناطيسي نحو الكعبة المشرفة في مكة المكرمة بدقة.</li>
+        </ul>
+        <div class="badge-highlight">
+          🔒 <strong>معالجة محلية 100% داخل جهازك:</strong> إحداثيات الموقع لا تُرسل مطلقاً إلى خوادمنا ولا إلى أي سيرفر خارجي. كل المعادلات الفلكية وحسابات القبلة تتم لحظياً ومحلياً داخل معالج هاتفك الذكي فقط.
+        </div>
+        <p style="margin-top: 10px;">
+          كما يتيح التطبيق خياراً يدوياً لاختيار المدينة من قائمة المدن دون الحاجة إلى تفعيل نظام GPS إذا كان المستخدم يفضل ذلك.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>🔔 ٣. الإشعارات والمنبهات (Notifications & Alarms)</h2>
+        <p>
+          لضمان عدم تفويت أي صلاة، يستخدم التطبيق أذونات الإشعارات والتنبيه الدقيق (<strong>POST_NOTIFICATIONS</strong> و <strong>SCHEDULE_EXACT_ALARM</strong>):
+        </p>
+        <ul>
+          <li>رفع الأذان والتذكير بمواقيت الصلاة في الوقت المحدد.</li>
+          <li>تنبيه صلاة الفجر وموعد السحور للمحافظة على قيام الفجر وصيام التطوع ورمضان.</li>
+        </ul>
+        <p>
+          هذه الإشعارات تتم إدارتها بالكامل من خلال نظام جدولة المنبهات المحلي في نظام أندرويد، ويمكنك تعطيل أو تخصيص أي تنبيه من داخل إعدادات التطبيق أو عبر إعدادات هاتفك في أي وقت.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>🎧 ٤. المحتوى الصوتي وتلاوات القرآن الكريم (Audio Content)</h2>
+        <p>
+          يقدم التطبيق تلاوات القرآن الكريم بصوت أشهر القراء ونماذج لأصوات الأذان:
+        </p>
+        <ul>
+          <li>يتم تشغيل المقاطع الصوتية عبر خدمة التشغيل في الخلفية (<strong>FOREGROUND_SERVICE_MEDIA_PLAYBACK</strong>) لتمكينك من الاستماع أثناء استخدام تطبيقات أخرى أو عند إغلاق الشاشة.</li>
+          <li>يتم بث التلاوات مباشرة من مصادر عامة وموثوقة (مثل خوادم القرآن الكريم المفتوحة) دون جمع أو ربط سجل الاستماع بأي هوية مستخدم.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>💳 ٥. مجانية التطبيق والأسعار (Availability & Pricing)</h2>
+        <p>
+          جميع المزايا الأساسية في تطبيق "صلي في وقتك" متاحة حالياً مجاناً بالكامل:
+        </p>
+        <ul>
+          <li><strong>الوصول المجاني:</strong> مواقيت الصلاة، بوصلة القبلة، القرآن الكريم، الأذكار، والتسبيح متاحة مجاناً بدون أي مدفوعات داخل التطبيق.</li>
+          <li><strong>عدم جمع بيانات الدفع:</strong> لا يطلب التطبيق أو يعالج أو يخزن أي أرقام بطاقات بنكية أو حسابات دفع خارجية.</li>
+          <li><strong>السعر المرجعي المستقبلي:</strong> في حال طرح خطة بلس اختيارية مستقبلاً عبر <strong>فوترة Google Play</strong>، يكون سعرها المرجعي <strong>⁦3.99 USD⁩ / شهرياً</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>👶 ٦. خصوصية الأطفال (Children's Privacy)</h2>
+        <p>
+          تطبيق "صلي في وقتك" مناسب وموجه لجميع الفئات العمرية والمسلمين من مختلف الأعمار، وهو متوافق تماماً مع قانون حماية خصوصية الأطفال على الإنترنت (COPPA). نحن لا نجمع أي بيانات تعريف شخصية من الأطفال دون سن 13 عاماً.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>🛡️ ٧. حقوق المستخدم وإلغاء الأذونات (Your Privacy Rights)</h2>
+        <p>
+          يحق لك في أي وقت:
+        </p>
+        <ul>
+          <li>إلغاء صلاحية الوصول إلى الموقع الجغرافي من خلال: <em>إعدادات الهاتف &gt; التطبيقات &gt; صلي في وقتك &gt; الأذونات &gt; الموقع &gt; رفض</em>.</li>
+          <li>تعطيل الإشعارات والتنبيهات بنقرة واحدة داخل التطبيق أو عبر إعدادات النظام.</li>
+          <li>حذف كافة البيانات المؤقتة المخزنة محلياً على الجهاز عبر مسح ذاكرة التخزين المؤقت للتطبيق.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>📬 ٨. التواصل مع المطور</h2>
+        <p>
+          إذا كان لديك أي سؤال، استفسار أو اقتراح حول سياسة الخصوصية هذه أو حول التطبيق، يسعدنا تواصلك المباشر مع المطور:
+        </p>
+        <p>
+          <strong>المطور:</strong> عبد السميع مولاي الحسن (Abdessamie My El Hassane)<br>
+          <strong>البريد الإلكتروني:</strong> <a href="mailto:ABDESSAMIE.MYELHASSANE@gmail.com" style="color: var(--primary); font-weight: bold;">ABDESSAMIE.MYELHASSANE@gmail.com</a><br>
+          <strong>الدولة:</strong> المملكة المغربية
+        </p>
+      </div>
+    </main>
+
+    <!-- ENGLISH CONTENT -->
+    <main id="content-en" class="lang-content">
+      <div class="card">
+        <h2>📌 1. Introduction & Overview</h2>
+        <p>
+          Welcome to <strong>Prayontime (صلي في وقتك)</strong>. We are committed to protecting your privacy and ensuring transparency in how our application operates. This Privacy Policy details our practices concerning data collection, device permissions, and the handling of user information for astronomical prayer times, Qibla compass bearing, Holy Quran recitations, and Tasbih counter.
+        </p>
+        <p>
+          This app is developed and owned by <strong>Abdessamie My El Hassane</strong>, engineered to provide an authentic, ad-free, and respectful Islamic experience while adhering strictly to Google Play Developer Policies and global data privacy standards (including GDPR).
+        </p>
+        <div class="badge-highlight">
+          ✅ <strong>Zero Data Selling:</strong> Prayontime does NOT sell, rent, monetize, or transmit your personal data or geographical coordinates to any advertisers, data brokers, or third-party networks.
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>📍 2. Location Permissions & 100% On-Device Processing</h2>
+        <p>
+          The application requests access to your device location (<strong>ACCESS_FINE_LOCATION</strong> and <strong>ACCESS_COARSE_LOCATION</strong>) strictly for two primary functional utilities:
+        </p>
+        <ul>
+          <li><strong>Accurate Prayer Times:</strong> Calculating high-precision astronomical prayer times (Fajr, Sunrise, Dhuhr, Asr, Maghrib, Isha) based on your exact latitude and longitude.</li>
+          <li><strong>Qibla Direction:</strong> Calculating the precise Great Circle bearing towards the Holy Kaaba in Mecca, Saudi Arabia from your present position.</li>
+        </ul>
+        <div class="badge-highlight">
+          🔒 <strong>100% Device-Local Calculations:</strong> Your location coordinates never leave your device. All astronomical calculations, angle conversions, and magnetic offsets are computed locally inside your device hardware. Your GPS coordinates are never stored on external servers or tracked over time.
+        </div>
+        <p style="margin-top: 10px;">
+          Users may also choose manual city selection from our curated worldwide city database if they prefer not to enable GPS location.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>🔔 3. Notifications & Exact Alarms</h2>
+        <p>
+          To help Muslims fulfill their religious obligations promptly, the app requests notification and alarm permissions (<strong>POST_NOTIFICATIONS</strong> and <strong>SCHEDULE_EXACT_ALARM</strong>):
+        </p>
+        <ul>
+          <li>Playing the Adhan and displaying timely notifications at the precise moment of prayer call.</li>
+          <li>Dedicated Fajr and Suhoor waking alerts to assist in morning worship, voluntary fasting, and Ramadan.</li>
+        </ul>
+        <p>
+          All alert schedules run through Android's native internal alarm manager and operate entirely offline. You have complete control to toggle notifications per prayer or disable all alerts at any time.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>🎧 4. Audio Streaming & Quranic Content</h2>
+        <p>
+          Prayontime provides Quranic recitation audio and Adhan audio previews:
+        </p>
+        <ul>
+          <li>We utilize a media foreground service (<strong>FOREGROUND_SERVICE_MEDIA_PLAYBACK</strong>) so you can listen seamlessly to the Holy Quran while multitasking or with your screen locked.</li>
+          <li>Audio is streamed on-demand from trusted, open-access Islamic repositories without tracking personal identity, profiling, or analyzing user listening history.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>💳 5. App Availability & Pricing</h2>
+        <p>
+          All core features in Prayontime are currently available 100% free of charge:
+        </p>
+        <ul>
+          <li><strong>Free Core Access:</strong> Prayer times, Qibla compass, Holy Quran, Adhkar, and Tasbih are unlocked with no payment required.</li>
+          <li><strong>No External Payment Collection:</strong> Prayontime does not request, process, or store credit card numbers or external payment accounts.</li>
+          <li><strong>Future Optional Plan Reference:</strong> Any future optional Plus plan offered through <strong>Google Play Billing</strong> is referenced at <strong>3.99 USD / month</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>👶 6. Children's Privacy (COPPA Compliance)</h2>
+        <p>
+          Our application is designed for Muslims and families worldwide and is completely safe for all age groups. We do not knowingly solicit or collect personally identifiable information from children under the age of 13. If you believe any information was inadvertently provided, please contact us immediately to purge the record.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>🛡️ 7. User Control & Permission Revocation</h2>
+        <p>
+          You retain full authority over your device and data permissions:
+        </p>
+        <ul>
+          <li>You can revoke GPS location access at any time via: <em>Device Settings &gt; Apps &gt; Prayontime &gt; Permissions &gt; Location &gt; Don't allow</em>.</li>
+          <li>You can disable notification alerts directly from the app interface or through Android Notification settings.</li>
+          <li>You can wipe all locally stored preferences at any time by clearing the app cache or uninstalling the app.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>📬 8. Developer Contact & Support</h2>
+        <p>
+          If you have questions, feedback, or data privacy inquiries regarding this Privacy Policy, please contact the developer directly:
+        </p>
+        <p>
+          <strong>Developer & Publisher:</strong> Abdessamie My El Hassane (عبد السميع مولاي الحسن)<br>
+          <strong>Email:</strong> <a href="mailto:ABDESSAMIE.MYELHASSANE@gmail.com" style="color: var(--primary); font-weight: bold;">ABDESSAMIE.MYELHASSANE@gmail.com</a><br>
+          <strong>Country:</strong> Kingdom of Morocco (المملكة المغربية)<br>
+          <strong>Application ID:</strong> <code>com.abdessamie.myelhassane.salifwaqtak</code>
+        </p>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2026 Abdessamie My El Hassane • جميع الحقوق محفوظة • All Rights Reserved</p>
+      <p style="margin-top: 4px;">Prayontime (صلي في وقتك) • Application Package: com.abdessamie.myelhassane.salifwaqtak</p>
+    </footer>
+  </div>
+
+  <script>
+    function setLanguage(lang) {
+      const htmlRoot = document.getElementById('html-root');
+      const body = document.body;
+      const btnAr = document.getElementById('btn-ar');
+      const btnEn = document.getElementById('btn-en');
+      const contentAr = document.getElementById('content-ar');
+      const contentEn = document.getElementById('content-en');
+      const title = document.getElementById('header-title');
+      const subtitle = document.getElementById('header-subtitle');
+
+      if (lang === 'en') {
+        htmlRoot.setAttribute('lang', 'en');
+        htmlRoot.setAttribute('dir', 'ltr');
+        body.classList.add('lang-en');
+        btnEn.classList.add('active');
+        btnAr.classList.remove('active');
+        contentEn.classList.add('active');
+        contentAr.classList.remove('active');
+        title.textContent = "Prayontime (صلي في وقتك)";
+        subtitle.textContent = "Official Privacy Policy & Data Protection";
+      } else {
+        htmlRoot.setAttribute('lang', 'ar');
+        htmlRoot.setAttribute('dir', 'rtl');
+        body.classList.remove('lang-en');
+        btnAr.classList.add('active');
+        btnEn.classList.remove('active');
+        contentAr.classList.add('active');
+        contentEn.classList.remove('active');
+        title.textContent = "صلي في وقتك (Prayontime)";
+        subtitle.textContent = "سياسة الخصوصية الرسمية وحماية البيانات";
+      }
+    }
+
+    // Auto-detect ?lang=en or #en
+    window.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('lang') === 'en' || window.location.hash === '#en') {
+        setLanguage('en');
+      }
+    });
+  </script>
+</body>
+</html>

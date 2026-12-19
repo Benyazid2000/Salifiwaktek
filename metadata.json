@@ -1,0 +1,6 @@
+{
+  "name": "صلي في وقتك",
+  "description": "تطبيق صلي في وقتك للمطور عبد السميع مولاي الحسن (Abdessamie My El Hassane) - مواقيت الصلاة في الوقت الفعلي، اتجاه القبلة، وتلاوة القرآن الكريم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

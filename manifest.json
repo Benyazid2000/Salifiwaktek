@@ -1,0 +1,77 @@
+{
+  "id": "/?source=pwa",
+  "name": "Prayontime - صلي في وقتك",
+  "short_name": "Prayontime",
+  "description": "Prayontime (صلي في وقتك) - مواقيت الصلاة الدقيقة، القبلة، التسبيح الإلكتروني، وتلاوة القرآن الكريم",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "window-controls-overlay"],
+  "background_color": "#0284c7",
+  "theme_color": "#0284c7",
+  "orientation": "portrait-primary",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": [
+    "lifestyle",
+    "utilities",
+    "books"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Prayer Times",
+      "short_name": "Salat",
+      "description": "View prayer times",
+      "url": "/?tab=salat",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Qibla Compass",
+      "short_name": "Qibla",
+      "description": "Find Qibla direction",
+      "url": "/?tab=qibla",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Tasbih",
+      "short_name": "Tasbih",
+      "description": "Tasbih counter",
+      "url": "/?tab=tasbih",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Noble Quran",
+      "short_name": "Quran",
+      "description": "Read and listen to the Holy Quran",
+      "url": "/?tab=quran",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    }
+  ],
+  "prefer_related_applications": false
+}

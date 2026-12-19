@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.abdessamie.myelhassane.salifwaqtak",
+      "sha256_cert_fingerprints": [
+        "EA:21:BF:B8:A4:6C:3D:30:9E:54:E7:8A:84:79:6C:E1:F5:43:8C:EE:4E:8E:0E:9B:DF:9D:D0:5E:EE:93:D0:1C",
+        "7C:0A:AA:D7:F6:62:23:B5:BA:96:00:E5:F0:67:78:86:1A:CE:23:88:B4:31:B1:DA:23:CD:64:B1:00:62:E7:0C"
+      ]
+    }
+  }
+]
